@@ -6,6 +6,8 @@
 **Sources:** 10 research documents (~56,500 words) + verification report
 **Verification:** 45 claims verified, 28 hex colors programmatically validated, 0 cross-document contradictions, average crosswalk quality 4.6/5
 
+> **Operator action needed:** Ratify or adjust the resolved contradictions (§1) and pick a Phase 1 starting point (§3). The recommended first step is creating `hummbl-design-tokens` — a YAML/TOML source of truth that generates all color/font/livery tokens. Everything else depends on it.
+
 ---
 
 ## Executive Summary
