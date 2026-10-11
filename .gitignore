@@ -46,3 +46,8 @@ scratch/
 # Sync artifacts
 *.rsync-tmp
 *.conflict
+
+# HUMMBL fleet
+_internal/
+_between/
+_external/
