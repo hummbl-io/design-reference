@@ -12,7 +12,7 @@ An analysis of the best car garage/customization implementations in video games,
 1. **Technical (game dev perspective):** System architecture, data models, UI/UX patterns, modularity, extensibility
 2. **Philosophical (player archetypes):** What psychological needs the garage satisfies, how different player types use it, what identity expression it enables
 
-The goal: extract design principles for the HUMMBL Garage — our agent configuration system that uses the car garage metaphor — and plan integration with GTA 6 (launching November 19, 2026) for HUMMBL, LLC's corporate account.
+The goal: extract design principles for the HUMMBL Garage — our agent configuration system that uses the car garage metaphor — and plan integration with GTA 6 (launching November 19, 2026) for HUMMBL's corporate account.
 
 ---
 
@@ -164,12 +164,12 @@ Each garage serves a different **player archetype** not just functionally but cu
 | **The Criminal** | Paradise Garage | Cars as tools for crime — function over form |
 | **The Cruiser** | Any safehouse | Sunday drives with turn signals — immersion as relaxation |
 
-### HUMMBL, LLC GTA 6 Integration Plan
+### HUMMBL GTA 6 Integration Plan
 
-**Objective:** Create a HUMMBL, LLC presence in GTA 6 that mirrors the fleet's agent garage system.
+**Objective:** Create a HUMMBL presence in GTA 6 that mirrors the fleet's agent garage system.
 
 **Phase 1 — Launch (November 19, 2026):**
-- Pre-order Ultimate Edition for HUMMBL, LLC account (get Rideout Customs + One-Eyed Willie's)
+- Pre-order Ultimate Edition for HUMMBL account (get Rideout Customs + One-Eyed Willie's)
 - Secure the Vintage Vice City Pack (pre-order bonus, '55 Vapid Stanier with weapons locker)
 - Claim all Ultimate Edition vehicles:
   - '95 Gotti Cheetah
@@ -178,7 +178,7 @@ Each garage serves a different **player archetype** not just functionally but cu
   - Crest Kayak (Jason's Safehouse)
   - Vapid Ganado pickup (Jason's Safehouse)
   - Shitzu Squalo boat (with weapons crate)
-- Establish HUMMBL, LLC's first garage as a fleet "showroom"
+- Establish HUMMBL's first garage as a fleet "showroom"
 
 **Phase 2 — Fleet Mapping (post-launch):**
 - Map each HUMMBL agent to a GTA 6 car:
@@ -421,7 +421,7 @@ Across all games, six archetypes appear consistently:
 
 ---
 
-## GTA 6 — HUMMBL, LLC Account Plan
+## GTA 6 — HUMMBL Account Plan
 
 ### Edition & Pre-Order
 
@@ -434,7 +434,7 @@ Across all games, six archetypes appear consistently:
 | **Launch** | November 19, 2026 | — |
 | **Pre-order bonus** | Vintage Vice City Pack ('55 Vapid Stanier, clothing, weapon pattern) + 1 month GTA+ | — |
 
-### Ultimate Edition Exclusive Content (for HUMMBL, LLC)
+### Ultimate Edition Exclusive Content (for HUMMBL)
 
 **Vehicles:**
 - '95 Gotti Cheetah — high-performance flagship

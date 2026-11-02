@@ -1,4 +1,4 @@
-# HUMMBL, LLC — Top 10 Games Index
+# HUMMBL — Top 10 Games Index
 
 **Date:** 2026-09-02
 **Tags:** `#garage` `#hummbl-llc` `#game-design` `#vision` `#fleet`
@@ -7,7 +7,7 @@
 
 ## Selection Criteria
 
-Games are ranked by their relevance to HUMMBL, LLC across five dimensions:
+Games are ranked by their relevance to HUMMBL across five dimensions:
 
 1. **Garage/Customization** — Does the game have a system for configuring, tuning, and expressing identity through builds?
 2. **Fleet/Multi-Agent** — Does the game involve managing multiple autonomous or semi-autonomous entities?
@@ -23,7 +23,7 @@ Each game is scored 0-5 on each dimension, with a composite score determining ra
 
 | Rank | Game | Score | Primary Relevance |
 |------|------|-------|-------------------|
-| 1 | **GTA 6** | 23/25 | The flagship — car culture, HUMMBL LLC account, cultural garages |
+| 1 | **GTA 6** | 23/25 | The flagship — car culture, HUMMBL account, cultural garages |
 | 2 | **Factorio: Space Age** | 22/25 | Fleet logistics, automation, interplanetary agent coordination |
 | 3 | **Minecraft** | 21/25 | World-building, server fleet, MCP integration, Reuben's vision |
 | 4 | **Stellaris** | 20/25 | Empire governance, fleet doctrine, diplomacy, ethics systems |
@@ -60,7 +60,7 @@ Each game is scored 0-5 on each dimension, with a composite score determining ra
 | **Developer** | Rockstar Games |
 | **Release** | November 19, 2026 |
 | **Platforms** | PlayStation 5, Xbox Series X/S |
-| **Edition** | Ultimate Edition ($99.99) — HUMMBL, LLC account |
+| **Edition** | Ultimate Edition ($99.99) — HUMMBL account |
 | **Setting** | Leonida (Florida stand-in), Vice City |
 
 ### Why It's #1
@@ -72,7 +72,7 @@ GTA 6 is the only game that scores 4+ on every dimension. It has:
 - **NPC honor system** (RDR2-style world reactions to behavior)
 - **Deep simulation** (eating, sleeping, exertion affect appearance)
 - **Florida car culture** as world-building (donk, lowrider, off-road, street racing)
-- **Operator vision** — Reuben wants HUMMBL, LLC in GTA 6. This is the flagship.
+- **Operator vision** — Reuben wants HUMMBL in GTA 6. This is the flagship.
 
 ### HUMMBL Integration
 
@@ -89,7 +89,7 @@ The HUMMBL fleet maps directly to GTA 6 vehicles and garages:
 | pi | Dinka Enduro motorcycle | Jason's Safehouse |
 
 ### Action Items
-- [ ] Pre-order Ultimate Edition for HUMMBL, LLC account
+- [ ] Pre-order Ultimate Edition for HUMMBL account
 - [ ] Claim Vintage Vice City Pack (pre-order bonus)
 - [ ] Pre-load November 12
 - [ ] Launch November 19 — document every vehicle and garage
@@ -190,7 +190,7 @@ Stellaris is the **governance simulator**. The 4.5 "Cygnus" update added Fleet D
 
 | Stellaris Concept | HUMMBL Equivalent |
 |-------------------|-------------------|
-| Empire | HUMMBL, LLC |
+| Empire | HUMMBL |
 | Fleet Doctrine (6 types) | Agent class system (scout, builder, tank, sprinter, etc.) |
 | Ship design automation | Agent auto-configuration based on doctrine |
 | Weapon/Defense preferences | Agent capability preferences (read-only vs write) |
@@ -405,7 +405,7 @@ There's no game that combines all three pillars perfectly. GTA 6 comes closest (
 
 | Priority | Action | Game | Deadline |
 |----------|--------|------|----------|
-| **P0** | Pre-order GTA 6 Ultimate Edition for HUMMBL, LLC | GTA 6 | Before Nov 19 |
+| **P0** | Pre-order GTA 6 Ultimate Edition for HUMMBL | GTA 6 | Before Nov 19 |
 | **P1** | Install Factorio: Space Age on Delta | Factorio | This week |
 | **P1** | Set up Minecraft server with MCP integration | Minecraft | This week |
 | **P2** | Install Stellaris 4.5 beta | Stellaris | When stable |
