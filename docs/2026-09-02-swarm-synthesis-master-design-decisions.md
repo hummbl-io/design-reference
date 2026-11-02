@@ -253,7 +253,7 @@ livery:
 
 **Combination space:** 7 × 9 × 10 × 8 × 30+ = 21,600+ base combinations
 
-**HUMMBL LLC proposed blazon:** *"Sable, a pall reversed between in chief two mullets Argent and in base a cogwheel Or"*
+**HUMMBL proposed blazon:** *"Sable, a pall reversed between in chief two mullets Argent and in base a cogwheel Or"*
 
 ### 2.7 Garage / Automotive Metaphor
 
@@ -355,7 +355,7 @@ livery:
 ### Phase 3: Heraldic Identity
 1. Build heraldic grammar JSON schema
 2. Implement SHA-256 procedural generator (Python/TS)
-3. Design fleet arms (HUMMBL LLC) + 5 host patches
+3. Design fleet arms (HUMMBL) + 5 host patches
 4. Generate bus message ICS flag icon set
 5. Integrate with agent profile system
 

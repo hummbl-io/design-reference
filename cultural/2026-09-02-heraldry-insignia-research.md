@@ -184,7 +184,7 @@ Heraldry is not limited to individuals — corporations, universities, cities, a
 
 ### HUMMBL Crosswalk
 
-- **HUMMBL LLC coat of arms:** The fleet needs a corporate coat of arms — the master identity all agent arms relate to (as members relate to a livery company). Proposed blazon: *Sable, a pall reversed between in chief two mullets Argent and in base a cogwheel Or* — dark field (the void), pall (fleet structure: agents, hosts, bus), stars (guidance), cogwheel (engineering).
+- **HUMMBL coat of arms:** The fleet needs a corporate coat of arms — the master identity all agent arms relate to (as members relate to a livery company). Proposed blazon: *Sable, a pall reversed between in chief two mullets Argent and in base a cogwheel Or* — dark field (the void), pall (fleet structure: agents, hosts, bus), stars (guidance), cogwheel (engineering).
 - **Agent "livery badges":** Each agent role gets a simplified badge for compact display — gear (Engineer), scroll (Memory), lens (Scanner), compass (Research), wrench (Ops), star (Coordinator). These unify the "collar devices" from the military crosswalk into a single badge system.
 - **Armes parlantes → agent name puns:** Agent arms could include charges that pun on the agent's name — devin a divining rod/compass, hermes a caduceus, nexus a knot/intersection. Makes arms memorable and personal.
 
@@ -328,7 +328,7 @@ HUMMBL is a multi-agent AI fleet with 11 agents across multiple hosts, coordinat
 
 ### HUMMBL Crosswalk
 
-This section is the crosswalk — the identity system is designed above and synthesized in the final section. Key implementation steps: (1) define the heraldic grammar as a JSON schema (7 shapes, 9 tinctures, 10 divisions, 8 ordinaries, 30+ charges, rule of tincture enforced); (2) build the generator (`agent_name → SHA-256 → hash bytes → heraldic parameters → layered SVG + blazon`); (3) manually design fleet arms (HUMMBL LLC) and host patches; (4) serialize every agent's arms as a blazon string in `~/.agents/ROSTER.md`; (5) build the 9-icon bus message set from ICS flag geometry; (6) publish an internal fleet brand kit.
+This section is the crosswalk — the identity system is designed above and synthesized in the final section. Key implementation steps: (1) define the heraldic grammar as a JSON schema (7 shapes, 9 tinctures, 10 divisions, 8 ordinaries, 30+ charges, rule of tincture enforced); (2) build the generator (`agent_name → SHA-256 → hash bytes → heraldic parameters → layered SVG + blazon`); (3) manually design fleet arms (HUMMBL) and host patches; (4) serialize every agent's arms as a blazon string in `~/.agents/ROSTER.md`; (5) build the 9-icon bus message set from ICS flag geometry; (6) publish an internal fleet brand kit.
 
 ---
 
@@ -356,7 +356,7 @@ function generateAgentArms(agentName):
 ### Implementation Priorities
 
 1. **Phase 1:** Heraldic grammar JSON schema + generator (Python/TS). Generate arms for all 11 agents.
-2. **Phase 2:** Design fleet arms (HUMMBL LLC) + 5 host patches (manual).
+2. **Phase 2:** Design fleet arms (HUMMBL) + 5 host patches (manual).
 3. **Phase 3:** Bus message icon set (9 ICS-derived icons).
 4. **Phase 4:** Integrate into fleet tooling — terminal prompts, bus display, dashboards.
 5. **Phase 5:** Publish internal fleet brand kit.

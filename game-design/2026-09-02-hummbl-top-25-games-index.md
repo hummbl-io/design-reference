@@ -1,4 +1,4 @@
-# HUMMBL, LLC — Top 25 Games Index (Expanded)
+# HUMMBL — Top 25 Games Index (Expanded)
 
 **Date:** 2026-09-02
 **Tags:** `#garage` `#hummbl-llc` `#game-design` `#vision` `#fleet` `#ip-crosswalk`
@@ -38,13 +38,13 @@ Each game is scored 0-5 on all 13 dimensions. The composite score (out of 65) de
 
 | Rank | Game | Score | Primary Mechanic | HUMMBL IP Crosswalk |
 |------|------|-------|------------------|---------------------|
-| 1 | **GTA 6** | 52/65 | Open world + cultural garages | HUMMBL LLC account, fleet-as-cars |
+| 1 | **GTA 6** | 52/65 | Open world + cultural garages | HUMMBL account, fleet-as-cars |
 | 2 | **Factorio: Space Age** | 51/65 | Fleet logistics + automation | Agent fleet = space platform fleet |
 | 3 | **Minecraft** | 50/65 | World-building + MCP integration | Agent-managed worlds, VR vision |
 | 4 | **Stellaris** | 49/65 | Governance + fleet doctrine | Agent class system, trust distribution |
 | 5 | **RimWorld** | 48/65 | Emergent narrative + pawn traits | Agent personas, orchestration modes |
 | 6 | **Dwarf Fortress** | 47/65 | Simulation depth + emergent history | World model, emergent agent behavior |
-| 7 | **EVE Online** | 46/65 | Player-driven economy + governance | Corporation = HUMMBL LLC, DeepMind AI research |
+| 7 | **EVE Online** | 46/65 | Player-driven economy + governance | Corporation = HUMMBL, DeepMind AI research |
 | 8 | **Outer Wilds** | 45/65 | Time loop + knowledge progression | Session lifecycle, world model resets |
 | 9 | **Death Stranding 2** | 44/65 | Asynchronous multiplayer + infrastructure | Bus protocol, shared agent artifacts |
 | 10 | **Forza Horizon 6** | 43/65 | Garage engineering + PI classification | Car spec pipeline, agent classification |
@@ -112,7 +112,7 @@ This is the core of the expansion. Each game's primary mechanic maps to a specif
 | NPC honor system | Agent behavior reputation tracking |
 | Florida car culture as world-building | Fleet culture as HUMMBL identity |
 | Vehicle customization pipeline | Car spec build pipeline (chassis → engine → wheels → skills → paint) |
-| Ultimate Edition pre-order | HUMMBL, LLC account — the fleet needs a home |
+| Ultimate Edition pre-order | HUMMBL account — the fleet needs a home |
 
 **The IP insight:** GTA 6 proves that **identity is infrastructure**. The garages aren't just menus — they're cultural spaces that define what kind of operator you are. HUMMBL's Garage should be the same: not just a configuration tool, but an identity expression system.
 
@@ -161,7 +161,7 @@ This is the core of the expansion. Each game's primary mechanic maps to a specif
 
 | Stellaris Mechanic | HUMMBL IP |
 |-------------------|-----------|
-| Empire | HUMMBL, LLC |
+| Empire | HUMMBL |
 | Fleet Doctrine (6 types, 4.5 update) | Agent class system (scout, builder, tank, sprinter, etc.) |
 | Ship design automation | Agent auto-configuration based on doctrine |
 | Weapon/Defense preferences | Agent capability preferences (read-only vs write) |
@@ -221,7 +221,7 @@ This is the core of the expansion. Each game's primary mechanic maps to a specif
 
 | EVE Online Mechanic | HUMMBL IP |
 |---------------------|-----------|
-| Corporation | HUMMBL, LLC |
+| Corporation | HUMMBL |
 | Player-driven economy | Fleet economy (compute, tokens, time as currency) |
 | Corporation governance | Fleet governance (OWNER/TRUSTED/MEDIUM tiers) |
 | Factional Warfare | Agent competition / red team vs blue team |
@@ -637,7 +637,7 @@ In the top 10, I noted that no game combines all three pillars (Garage + Fleet +
 
 | Priority | Action | Game | Deadline |
 |----------|--------|------|----------|
-| **P0** | Pre-order GTA 6 Ultimate Edition for HUMMBL, LLC | GTA 6 | Before Nov 19 |
+| **P0** | Pre-order GTA 6 Ultimate Edition for HUMMBL | GTA 6 | Before Nov 19 |
 | **P1** | Install Factorio: Space Age on Delta | Factorio | This week |
 | **P1** | Set up Minecraft server with MCP integration | Minecraft | This week |
 | **P1** | Install Outer Wilds on Delta (session model reference) | Outer Wilds | This week |
