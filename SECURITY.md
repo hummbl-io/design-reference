@@ -13,4 +13,4 @@ We aim to respond within 48 hours and coordinate a responsible disclosure timeli
 ## Standard
 
 This repository adheres to the HUMMBL Organization Security Standards.
-See `hummbl-io/hummbl-governance` for organization-wide security baselines.
+See `hummbl-io/hummbl-governance` (internal repo — fleet members only) for organization-wide security baselines.
