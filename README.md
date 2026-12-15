@@ -34,5 +34,5 @@ design-reference/
 
 ## Sync
 
-Delta and Anvil both have a clone at `~/PROJECTS/inspiration/`.
+Delta and Anvil both have a clone at `~/PROJECTS/design-reference/`.
 Sync via git push/pull.
