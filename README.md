@@ -36,3 +36,7 @@ design-reference/
 
 Delta and Anvil both have a clone at `~/PROJECTS/inspiration/`.
 Sync via git push/pull.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
