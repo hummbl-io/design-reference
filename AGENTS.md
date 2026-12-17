@@ -43,12 +43,12 @@ No build step. Documents are plain markdown.
 
 ## Sync
 
-Delta and Anvil both maintain clones at `~/PROJECTS/inspiration/`.
+Delta and Anvil both maintain clones at `~/PROJECTS/design-reference/`.
 Sync via standard git push/pull over Tailscale SSH.
 
 ## Fleet Hosts
 
 | Host | Path | Notes |
 |------|------|-------|
-| delta | `/work/active/inspiration/` | Primary working copy |
-| anvil | `C:\Users\Owner\PROJECTS\inspiration\` | Synced via git pull |
+| delta | `/work/active/design-reference/` | Primary working copy |
+| anvil | `C:\Users\Owner\PROJECTS\design-reference\` | Synced via git pull |
